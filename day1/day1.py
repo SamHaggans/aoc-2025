@@ -46,4 +46,4 @@ def main(filename):
     print(ans)
 
 if __name__ == "__main__":
-    main("input_test.txt")
+    main("input_2.txt")
